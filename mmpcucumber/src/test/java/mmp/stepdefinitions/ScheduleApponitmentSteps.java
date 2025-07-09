@@ -1,15 +1,17 @@
 package mmp.stepdefinitions;
 import java.io.IOException;
 import java.util.HashMap;
+
 import org.junit.Assert;
+
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import mmp.helper.BaseClass;
+import mmp.helper.FrameworkLibrary;
 import mmp.pages.HomePage;
 import mmp.pages.LoginPage;
 import mmp.pages.ScheduleAppointmentPage;
-public class ScheduleApponitmentSteps extends BaseClass{
+public class ScheduleApponitmentSteps extends FrameworkLibrary {
 
 	LoginPage login;
 	ScheduleAppointmentPage sPage;

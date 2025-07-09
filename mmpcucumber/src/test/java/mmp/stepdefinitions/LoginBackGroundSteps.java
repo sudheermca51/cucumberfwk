@@ -7,11 +7,11 @@ import org.junit.Assert;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import mmp.helper.BaseClass;
+import mmp.helper.FrameworkLibrary;
 import mmp.helper.HelperClass;
 import mmp.pages.LoginPage;
 
-public class LoginBackGroundSteps extends BaseClass{
+public class LoginBackGroundSteps extends FrameworkLibrary {
 	 HelperClass helper;
 	 LoginPage loginPage;
 	 
@@ -22,7 +22,7 @@ public class LoginBackGroundSteps extends BaseClass{
 	@When("I have nagivated to login Page")
 	public void i_have_nagivated_to_login_page() {
 		helper=new HelperClass(driver);
-		helper.launchBrowser("http://96.84.175.78/MMP-Release2-Integrated-Build.6.8.000/portal/login.php");
+		helper.launchBrowser("http://85.209.95.122/MMP-Release2-Integrated-Build.6.8.000/portal/login.php");
 	}
 	@Then("Login Page is displayed successfully")
 	public void login_page_is_displayed_successfully() {

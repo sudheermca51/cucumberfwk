@@ -7,11 +7,11 @@ import org.junit.Assert;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import mmp.helper.BaseClass;
+import mmp.helper.FrameworkLibrary;
 import mmp.helper.HelperClass;
 import mmp.pages.LoginPage;
 
-public class LoginSteps extends BaseClass{
+public class LoginSteps extends FrameworkLibrary {
 
    LoginPage loginPage;
    HelperClass helper;
