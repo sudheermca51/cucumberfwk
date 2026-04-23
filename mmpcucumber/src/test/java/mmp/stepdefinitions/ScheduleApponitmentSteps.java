@@ -22,7 +22,7 @@ public class ScheduleApponitmentSteps extends FrameworkLibrary {
 	public void login() throws IOException {
 		instantiateDriver();
 		login = new LoginPage(driver);
-		login.login("ria1","Ria12345");
+		login.login(pro.getProperty("patientUserName"),pro.getProperty("patientPassword"));
 	}
 
 	@When("Patient is able to do booking")

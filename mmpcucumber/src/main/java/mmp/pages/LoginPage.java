@@ -8,23 +8,25 @@ public class LoginPage {
 
 	WebDriver driver;             //null
 	
-	public LoginPage(WebDriver driver1)
+	public LoginPage(WebDriver driver)
 	{
-		driver=driver1;
+		this.driver=driver;
 	}
 	
 	public void login(String uname,String pword)
 	{
 		
-		driver.findElement(By.id("username")).sendKeys(uname);
-		driver.findElement(By.id("password")).sendKeys(pword);
-		driver.findElement(By.name("submit")).click();
+		driver.findElement(By.name("username")).sendKeys(uname);
+
+		driver.findElement(By.name("password")).sendKeys(pword);
+
+		driver.findElement(By.xpath("//button[@type='submit']")).click();
 		 
 		
 	}
 	public String fetchloginSuccessfulText()
 	{
-		String actual = driver.findElement(By.xpath("//h3[normalize-space()='Patient Portal']")).getText();
+		String actual = driver.findElement(By.xpath("//p/strong")).getText();
 		return actual;
 	}
 	public String handleAlert()
