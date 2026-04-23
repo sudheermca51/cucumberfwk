@@ -7,7 +7,7 @@ Feature: User can login to MMP Website site
 
     Examples: 
       | username | password |
-      | ria1     | Ria12345 |
+      | IITWorkforce | welcome |
       
   @regression
   Scenario Outline: User cannot login with valid username and password

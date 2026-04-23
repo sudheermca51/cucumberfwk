@@ -15,6 +15,7 @@ public class LoginSteps extends FrameworkLibrary {
 
    LoginPage loginPage;
    HelperClass helper;
+   String uname;
 	@Given("User visited to the mmp site")
 	public void user_visited_to_the_mmp_site() throws IOException {
 		instantiateDriver();
@@ -25,17 +26,19 @@ public class LoginSteps extends FrameworkLibrary {
 	@When("^Users inputs the valid (.*) and (.*)$")
 	public void users_inputs_the_valid_and(String username, String password) {
 		loginPage = new LoginPage(driver);
+		uname=username;
 		loginPage.login(username, password);
 	}
 	@When("^Users inputs the invalid (.*) and (.*)$")
 	public void users_inputs_the_invalid_and(String username, String password) {
 		loginPage = new LoginPage(driver);
+		uname=username;
 		loginPage.login(username, password);
 	}
 	@Then("User can login successfully")
 	public void user_can_login_successfully() {
 		  String actual = loginPage.fetchloginSuccessfulText();
-		  String expected="Patient Portal";
+		  String expected=uname;
 		  Assert.assertEquals(actual, expected);
 	}
 	@Then("User cannot login successfully")
